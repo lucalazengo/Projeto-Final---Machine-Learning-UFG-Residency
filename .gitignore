@@ -1,0 +1,5 @@
+.venv/
+*.csv
+*.xls
+*.xlsx
+*.xltm

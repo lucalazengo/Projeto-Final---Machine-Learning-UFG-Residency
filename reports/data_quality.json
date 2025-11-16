@@ -1,0 +1,12 @@
+{
+  "total_rows": 26781,
+  "missing_text": 1,
+  "dup_text": 1298,
+  "class_counts": {
+    "fato": 8927,
+    "tese": 8927,
+    "ruido": 8927
+  },
+  "mean_tokens": 2371.270079533998,
+  "std_tokens": 2865.0173824297985
+}
