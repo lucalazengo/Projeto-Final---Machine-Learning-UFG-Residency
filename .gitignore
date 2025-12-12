@@ -1,5 +1,22 @@
 .venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Data
+data/
+!data/.gitkeep
+
+# Models
+models/
+!models/.gitkeep
+
+# Local Reports (if generated)
+reports/*.txt
+reports/*.png
+reports/*.csv
+
+# Ignore large input files if explicitly in root (rare)
 *.csv
 *.xls
 *.xlsx
-*.xltm
